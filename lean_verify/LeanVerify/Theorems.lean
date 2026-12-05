@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms viaduc_reentrancy_blocked
+#print axioms viaduc_underpaid_rejected
+#print axioms viaduc_zero_owner_rejected
+#print axioms viaduc_mint_preserves_cap
+#print axioms viaduc_mint_conserves_supply_diff
+end LeanVerify
